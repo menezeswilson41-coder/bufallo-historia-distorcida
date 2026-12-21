@@ -3,68 +3,95 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Bufallo — Memória, História e Verdade</title>
+    <title>BUFALLO — Memória, História e Análise Crítica</title>
     <style>
-        body { font-family: Arial, sans-serif; background-color: #121212; color: #e0e0e0; margin: 0; padding: 0; line-height: 1.6; }
-        header { background-color: #1f1f1f; padding: 20px; text-align: center; border-bottom: 2px solid #c0392b; }
-        header h1 { margin: 0; letter-spacing: 3px; color: #ffffff; }
-        nav { background-color: #181818; padding: 10px; text-align: center; }
-        nav a { color: #e0e0e0; text-decoration: none; margin: 0 15px; font-weight: bold; }
-        nav a:hover { color: #e74c3c; }
-        .container { max-width: 900px; margin: 30px auto; padding: 0 20px; }
-        .card { background-color: #1e1e1e; padding: 20px; margin-bottom: 20px; border-radius: 8px; border-left: 4px solid #c0392b; }
-        .card h2 { margin-top: 0; color: #ffffff; }
-        .btn { display: inline-block; background-color: #c0392b; color: #fff; padding: 8px 15px; text-decoration: none; border-radius: 4px; margin-top: 10px; }
-        .btn:hover { background-color: #a93226; }
-        footer { background-color: #1f1f1f; padding: 20px; text-align: center; font-size: 0.9em; color: #aaa; margin-top: 40px; }
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: 'Segoe UI', Arial, sans-serif; background-color: #0f0f0f; color: #e4e4e7; line-height: 1.65; }
+        header { background: linear-gradient(180deg, #1c1917 0%, #0f0f0f 100%); padding: 50px 20px 35px; text-align: center; border-bottom: 1px solid #27272a; }
+        header h1 { font-size: 2.8rem; letter-spacing: 6px; color: #ffffff; margin-bottom: 8px; }
+        header p { color: #a1a1aa; font-size: 1.05rem; letter-spacing: 1px; }
+        nav { background-color: #18181b; padding: 14px 20px; text-align: center; position: sticky; top: 0; border-bottom: 1px solid #27272a; z-index: 10; }
+        nav a { color: #d4d4d8; text-decoration: none; margin: 0 18px; font-weight: 600; font-size: 0.95rem; transition: color 0.2s; }
+        nav a:hover { color: #ef4444; }
+        .container { max-width: 960px; margin: 40px auto; padding: 0 20px; }
+        .intro { background-color: #18181b; padding: 28px; border-radius: 10px; border: 1px solid #27272a; margin-bottom: 35px; }
+        .intro h2 { color: #ffffff; margin-bottom: 12px; font-size: 1.4rem; }
+        .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 22px; margin-bottom: 40px; }
+        .card { background-color: #18181b; padding: 24px; border-radius: 10px; border-top: 3px solid #dc2626; display: flex; flex-direction: column; justify-content: space-between; border-left: 1px solid #27272a; border-right: 1px solid #27272a; border-bottom: 1px solid #27272a; }
+        .card h3 { color: #ffffff; margin-bottom: 10px; font-size: 1.2rem; }
+        .card p { color: #a1a1aa; font-size: 0.95rem; margin-bottom: 20px; }
+        .btn { display: inline-block; background-color: #dc2626; color: #ffffff; padding: 10px 16px; text-decoration: none; border-radius: 6px; font-weight: bold; font-size: 0.9rem; text-align: center; transition: background 0.2s; }
+        .btn:hover { background-color: #b91c1c; }
+        .apoio-box { background-color: #1c1917; border: 1px solid #451a1a; border-left: 4px solid #dc2626; padding: 26px; border-radius: 10px; }
+        .apoio-box h2 { color: #fca5a5; margin-bottom: 14px; font-size: 1.3rem; }
+        .apoio-box ul { list-style: none; }
+        .apoio-box li { padding: 6px 0; border-bottom: 1px solid #292524; font-size: 0.95rem; }
+        .apoio-box li:last-child { border-bottom: none; }
+        footer { text-align: center; padding: 30px 20px; color: #71717a; font-size: 0.88rem; border-top: 1px solid #27272a; margin-top: 50px; }
     </style>
 </head>
 <body>
 
 <header>
     <h1>BUFALLO</h1>
-    <p>Memória · História · Análise Crítica</p>
+    <p>Memória · História · Verdade</p>
 </header>
 
 <nav>
     <a href="index.html">Início</a>
     <a href="historia-distorcida.html">História Distorcida</a>
-    <a href="#apoio">Linhas de Apoio</a>
+    <a href="#temas">Temas</a>
+    <a href="#apoio">Apoio e Denúncia</a>
 </nav>
 
 <div class="container">
-    <div class="card">
-        <h2>Ciência, História e Manipulação</h2>
-        <p>A história do racismo, da xenofobia, do antissemitismo e das manipulações populacionais entre 1600 e 2026 demonstra um padrão contínuo: a construção de hierarquias sociais, políticas ou pseudocientíficas para justificar a exploração económica, o controlo territorial ou a exclusão de grupos inteiros.</p>
-    </div>
+    <section class="intro">
+        <h2>O Projeto</h2>
+        <p>Este espaço analisa como mitos, preconceitos e falsas teorias foram usados ao longo dos séculos para justificar desigualdades, exclusão e violência. Aqui cruzamos factos históricos e evidências científicas para desmontar narrativas distorcidas.</p>
+    </section>
 
-    <div class="card">
-        <h2>História Distorcida: As pirâmides foram construídas por escravos?</h2>
-        <p>O cinema e os mitos populares fixaram a imagem de milhares de escravos chicoteados, mas as provas arqueológicas em Gizé revelam uma realidade muito diferente.</p>
-        <a href="historia-distorcida.html" class="btn">Saber mais →</a>
-    </div>
+    <section class="grid" id="temas">
+        <div class="card">
+            <div>
+                <h3>História Distorcida</h3>
+                <p>As pirâmides foram mesmo construídas por escravos? Descubra o que os registos arqueológicos em Gizé e o diário de Merer revelam sobre os trabalhadores do Antigo Egito.</p>
+            </div>
+            <a href="historia-distorcida.html" class="btn">Ler artigo completo →</a>
+        </div>
 
-    <div class="card">
-        <h2>Pseudociência e Eugenia</h2>
-        <p>Houve um tempo em que se mediam crânios para decidir quem valia mais. Livros, revistas e "especialistas" diziam que a desigualdade era natural — e muita gente acreditou porque a mentira vinha disfarçada de ciência.</p>
-    </div>
+        <div class="card">
+            <div>
+                <h3>Pseudociência e Eugenia</h3>
+                <p>Como medições enviesadas, o darwinismo social e teorias raciais tentaram disfarçar preconceitos políticos com uma falsa aparência de neutralidade científica.</p>
+            </div>
+            <a href="pseudociencia.html" class="btn">Explorar tema →</a>
+        </div>
 
-    <div class="card" id="apoio">
+        <div class="card">
+            <div>
+                <h3>Propaganda e Manipulação</h3>
+                <p>O papel dos meios de comunicação, cartazes e discursos na criação de inimigos públicos e na desumanização de grupos inteiros ao longo da história.</p>
+            </div>
+            <a href="propaganda.html" class="btn">Explorar tema →</a>
+        </div>
+    </section>
+
+    <section class="apoio-box" id="apoio">
         <h2>Apoio e Denúncia (Portugal)</h2>
         <ul>
-            <li><strong>APAV (Apoio à Vítima):</strong> 116 006 (gratuita, dias úteis, 8h–23h) | apav.pt</li>
-            <li><strong>Violência Doméstica:</strong> 800 202 148</li>
+            <li><strong>APAV (Apoio à Vítima):</strong> 116 006 (chamada gratuita, dias úteis, 8h–23h) | apav.pt</li>
+            <li><strong>CICDR (Comissão para a Igualdade e Contra a Discriminação Racial):</strong> cicdr.pt</li>
+            <li><strong>Violência Doméstica:</strong> 800 202 148 (gratuita, 24h)</li>
             <li><strong>Linha Internet Segura:</strong> 800 21 90 90</li>
             <li><strong>SNS 24 (Aconselhamento Psicológico):</strong> 808 24 24 24 (opção 4)</li>
-            <li><strong>Prevenção do Suicídio e Apoio Psicológico:</strong> 1411 (24h, gratuita)</li>
+            <li><strong>Linha Nacional de Prevenção do Suicídio:</strong> 1411 (gratuita, 24h)</li>
         </ul>
-    </div>
+    </section>
 </div>
 
 <footer>
-    <p>Projeto Bufallo — Arquivo Histórico e Educativo</p>
+    <p>Projeto BUFALLO — Arquivo Histórico e Educativo</p>
 </footer>
 
 </body>
 </html>
-
